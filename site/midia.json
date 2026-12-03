@@ -1,5 +1,19 @@
 {
-  "itens": [],
-  "arquivos": {},
-  "atualizado": "2026-11-30T12:15"
+  "itens": [
+    "video06_doomsday/corte_dificil_1",
+    "video06_doomsday/corte_facil_1",
+    "video06_doomsday/corte_facil_2",
+    "video06_doomsday/corte_impossivel_1",
+    "video06_doomsday/corte_medio_1",
+    "video06_doomsday/corte_medio_2"
+  ],
+  "arquivos": {
+    "video06_doomsday/corte_dificil_1": "5293106-1796322610",
+    "video06_doomsday/corte_facil_1": "5602225-1796321893",
+    "video06_doomsday/corte_facil_2": "5242421-1796322064",
+    "video06_doomsday/corte_impossivel_1": "5859038-1796322980",
+    "video06_doomsday/corte_medio_1": "5798615-1796322253",
+    "video06_doomsday/corte_medio_2": "5620799-1796322436"
+  },
+  "atualizado": "2026-12-03T15:48"
 }
