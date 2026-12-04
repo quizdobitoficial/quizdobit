@@ -4,7 +4,7 @@
     "video06_doomsday/corte_dificil_2",
     "video06_doomsday/corte_facil_2",
     "video06_doomsday/corte_impossivel_1",
-    "video06_doomsday/corte_medio_1",
+    "video06_doomsday/corte_impossivel_2",
     "video06_doomsday/corte_medio_2"
   ],
   "arquivos": {
@@ -12,8 +12,8 @@
     "video06_doomsday/corte_dificil_2": "5595828-1796322788",
     "video06_doomsday/corte_facil_2": "5242421-1796322064",
     "video06_doomsday/corte_impossivel_1": "5859038-1796322980",
-    "video06_doomsday/corte_medio_1": "5798615-1796322253",
+    "video06_doomsday/corte_impossivel_2": "5819014-1796323166",
     "video06_doomsday/corte_medio_2": "5620799-1796322436"
   },
-  "atualizado": "2026-12-03T16:22"
+  "atualizado": "2026-12-04T12:24"
 }
